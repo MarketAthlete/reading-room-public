@@ -1,15 +1,16 @@
 <!-- readme-standard: 2026-11-02 -->
-<img src="banner/banner.svg" alt="MarketAthlete, the reading room, for visitors: threads grow from one point toward five others, in vermilion." width="100%">
+<img src="banner/banner.svg" alt="MarketAthlete, the reading room, for visitors: threads grow from one point toward five others, in vermilion on a dark ground." width="100%">
 
-# <img src="assets/icons/door-open.svg" width="32" height="32" alt=""> MarketAthlete · the reading room, for visitors
+# <img src="assets/icons/door-open.svg" width="32" height="32" alt=""> `MarketAthlete` · the reading room, for visitors
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)). Nothing here speaks for Erkan yet.
+This room is part of the home on GitHub of Erkan, who publishes as Market Athlete. A friend in Erkan's community set
+the home up as a gift, and looks after it until Erkan wants the keys. What stays here is Erkan's to decide.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-d63c1a?style=flat-square)](https://marketathlete.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-4f170b?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-a32e14?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--02-a32e14?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** MarketAthlete › `reading-room-public` · public, served by GitHub Pages from `main` · twin of `reading-room` (private): only the paths an owner lists arrive here
@@ -17,7 +18,19 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [marketathlete.github.io/reading-room-public](https://marketathlete.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
-2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. MarketAthlete is a place being kept: a foundation, and nothing more yet.
+2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. Erkan's house on the web is somewhere else: [marketathlete.github.io](https://marketathlete.github.io/).
+
+## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> What will arrive, and how
+
+**What.** Only pages an owner chooses. The private room's list holds examples, ready and switched off: the room's *Start here*, the proposals' *Start here*, *New to GitHub: your first hour*, and the procedures on how a change travels and who says yes. They are about how a home on GitHub is kept, not about Erkan.
+
+**How.**
+
+1. An owner removes the `#` in front of a line in the private room's list, `PUBLIC-ALLOWLIST.txt`, by pull request. A helper never does.
+2. An owner gives the copy its key, once (`sh scripts/setup-lane-keys.sh` in the private room).
+3. On the next change there, a machine reads every listed file and copies it here. If a file cannot be read, or holds something that should not leave, nothing is copied.
+4. The copy writes `room-manifest.json`, and the front page lists the new pages by themselves.
+5. Putting the `#` back takes the page away again at the next copy.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> The members' room
 
@@ -54,6 +67,6 @@ served by GitHub Pages from `main`. `main` carries a deletion-only rule, because
 
 A shared page is corrected in the private room it came from, and the next copy brings the correction here. For this
 front page or this `README.md`, open an [issue](../../issues) or a pull request against `main`; a person with the role
-merges it. Not on GitHub? One message to Christopher is enough.
+merges it. The friend who looks after this home reads every issue.
 
-<sub>MarketAthlete on GitHub · [profile](https://github.com/MarketAthlete) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); the name on the door belongs to the person it is kept for. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Kept by the drasticstatic lab.</sub>
+<sub><code>MarketAthlete</code> on GitHub · [profile](https://github.com/MarketAthlete) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); Market Athlete, the name and the mark, is Erkan's. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Set up and looked after as a gift by a friend in Erkan's community.</sub>
