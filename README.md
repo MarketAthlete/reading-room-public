@@ -18,15 +18,23 @@ the home up as a gift, and looks after it until Erkan wants the keys. What stays
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [marketathlete.github.io/reading-room-public](https://marketathlete.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
-2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. Erkan's house on the web is somewhere else: [marketathlete.github.io](https://marketathlete.github.io/).
+2. <img src="assets/icons/book-open.svg" width="16" height="16" alt=""> **Two pages are on the shelf.** *How this house is built* is the idea of Erkan's house on the web. *Where every word comes from* is the rule behind what the house says, and how to suggest a change. Both sit in `000-start-here/` once the first copy has run.
+3. <img src="assets/icons/search.svg" width="16" height="16" alt=""> **Search engines may list this room.** Erkan's house on the web is somewhere else: [marketathlete.github.io](https://marketathlete.github.io/).
 
-## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> What will arrive, and how
+## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> What is on the shelf, and how more arrives
 
-**What.** Only pages an owner chooses. The private room's list holds examples, ready and switched off: the room's *Start here*, the proposals' *Start here*, *New to GitHub: your first hour*, and the procedures on how a change travels and who says yes. They are about how a home on GitHub is kept, not about Erkan.
+| | Page | What it says |
+| --- | --- | --- |
+| <img src="assets/icons/map.svg" width="16" height="16" alt=""> | *How this house is built* (`000-start-here/how-this-house-is-built.md`) | a floor plan drawn in chalk, three fires, two schemes named for two sessions of the trading day, a heat dial, and a pantry so nobody is lost. No trackers, no cookies, no forms |
+| <img src="assets/icons/book-marked.svg" width="16" height="16" alt=""> | *Where every word comes from* (`000-start-here/where-every-word-comes-from.md`) | every quotation in the house is one Erkan has published, with its page and the day it was read. A room with nothing in it yet says "Kept for Erkan" |
 
-**How.**
+These two were listed on 2 December 2026, so that the room does not open empty. If they are not here yet, the first copy has not run. Neither is in Erkan's voice, and Erkan can take either one back.
 
-1. An owner removes the `#` in front of a line in the private room's list, `PUBLIC-ALLOWLIST.txt`, by pull request. A helper never does.
+**What may come next.** Only pages an owner chooses. The private room's list holds examples, ready and switched off: the room's *Start here*, the proposals' *Start here*, *New to GitHub: your first hour*, and the procedures on how a change travels and who says yes. They are about how a home on GitHub is kept, not about Erkan.
+
+**How a page arrives.**
+
+1. An owner decides each line of the private room's list, `PUBLIC-ALLOWLIST.txt`. A line with a `#` in front is switched off. A helper never lists a page by its own choice.
 2. An owner gives the copy its key, once (`sh scripts/setup-lane-keys.sh` in the private room).
 3. On the next change there, a machine reads every listed file and copies it here. If a file cannot be read, or holds something that should not leave, nothing is copied.
 4. The copy writes `room-manifest.json`, and the front page lists the new pages by themselves.
@@ -62,6 +70,10 @@ front page reads to list them.
 
 The front page is plain HTML with no build step. It works on a phone, follows your light or dark setting, and is
 served by GitHub Pages from `main`. `main` carries a deletion-only rule, because the automatic copy writes to it.
+
+**Being found.** One line near the top of `index.html` says whether search engines may list this room:
+`<meta name="robots" content="index, follow">`. It has said yes since 2 December 2026. To ask them to leave the room
+out, change it to `noindex, nofollow`. The room has no `robots.txt` and no other switch.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 

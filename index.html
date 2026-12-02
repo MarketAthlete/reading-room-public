@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Market Athlete · Reading Room</title>
-<meta name="description" content="The public reading room of Erkan's home on GitHub. Erkan publishes as Market Athlete. Only the pages an owner has chosen to share are here; members read everything in the private room.">
-<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="The public reading room of Erkan's home on GitHub. Erkan publishes as Market Athlete. On the shelf: how Erkan's house on the web is built, and where every word in it comes from.">
+<!-- Search engines may list this room (2 December 2026). To ask them to leave it out, change the next line to: noindex, nofollow -->
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://marketathlete.github.io/reading-room-public/">
 <meta name="color-scheme" content="light dark">
 <style>
   :root { --bg:#fff8f6; --card:#ffffff; --ink:#2b0f09; --soft:#6e3b30; --line:#f3cfc5; --accent:#a32e14; --hot:#d63c1a; --tint:#feece7; }
@@ -32,6 +34,7 @@
   ul.files { list-style: none; padding: 0; margin: 0; display:grid; gap: 8px; }
   ul.files li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display:flex; flex-wrap: wrap; gap: .3em .8em; align-items: baseline; }
   ul.files .t { font-weight: 600; flex: 1 1 260px; }
+  ul.files .d { flex: 1 1 100%; order: 9; color: var(--soft); font-size: .92rem; }
   .muted { color: var(--soft); font-size: .92rem; }
   footer { margin-top: 40px; color: var(--soft); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 14px; }
   @media (prefers-reduced-motion: no-preference) { .card, ul.files li { transition: transform .15s ease; } .card:hover, ul.files li:hover { transform: translateY(-2px); } }
@@ -45,6 +48,16 @@
   <p class="muted">This room is part of the home on GitHub of Erkan, who publishes as Market Athlete. A friend in Erkan's community set the home up as a gift, and looks after it until Erkan wants the keys. What stays here is Erkan's to decide.</p>
   <div class="stripe" aria-hidden="true"></div>
 
+  <h2><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M12 7v14" /> <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /> </svg>  On the shelf</h2>
+  <div id="shared">
+    <ul class="files">
+      <li><span class="t">How this house is built</span><span class="d">The idea of Erkan's house on the web: a floor plan in chalk, three fires, two schemes, a heat dial, and a pantry so nobody is lost.</span></li>
+      <li><span class="t">Where every word comes from</span><span class="d">The rule behind its words: every quotation is one Erkan has published, with its page and the day it was read. And how to suggest a change.</span></li>
+    </ul>
+    <p class="muted">These two pages are listed for visitors. A link to each appears here once the copy from the private room has run.</p>
+  </div>
+  <noscript><p class="muted">The list of shared pages is in <a href="room-manifest.json">room-manifest.json</a> once the first copy has run.</p></noscript>
+
   <div class="grid">
     <div class="card door">
       <h3><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /> </svg>  Members: the reading room</h3>
@@ -56,7 +69,7 @@
     </div>
     <div class="card">
       <h3><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /> </svg>  New to GitHub?</h3>
-      <p>Your first hour, step by step, in SOP-COM-001: your own account and password, the invitation, five words, a helper. Listed below once it has arrived.</p>
+      <p>Your first hour, step by step, in SOP-COM-001: your own account and password, the invitation, five words, a helper. Listed on the shelf once it has arrived.</p>
     </div>
     <div class="card">
       <h3><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M7 20h10" /> <path d="M10 20c5.5-2.5.8-6.4 3-10" /> <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" /> <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" /> </svg>  This home</h3>
@@ -64,15 +77,11 @@
     </div>
   </div>
 
-  <h2><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M12 7v14" /> <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /> </svg>  Shared here</h2>
-  <div id="shared"><p class="muted">Nothing has been shared yet. The first pages an owner may choose are a short Start here and the first hour on GitHub. Pages arrive here only when an owner lists them, after a check that reads every file. Nothing is waiting on anyone.</p></div>
-  <noscript><p class="muted">The list of shared pages is in <a href="room-manifest.json">room-manifest.json</a> once anything has been shared.</p></noscript>
-
   <h2><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /> </svg>  Asking for access</h2>
   <p>Access is the owner's to give. An invitation, when there is one, comes by email from GitHub itself. Never send a password, a code or a key: nobody here will ever ask for one.</p>
 
   <h2><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /> </svg>  How a page gets here</h2>
-  <p class="muted">Every page starts in the private room. An owner lists it; a machine copies only the listed pages, after a tripwire that reads every file, including the words inside each PDF. Nobody edits this site by hand. The rule: a public page is never one that a machine or a person has not read.</p>
+  <p class="muted">Every page starts in the private room. An owner lists it; a machine copies only the listed pages, after a tripwire that reads every file, including the words inside each PDF. Nobody edits this site by hand. The rule: a public page is never one that a machine or a person has not read. Search engines may list this room.</p>
 
   <footer>
     Erkan's home on GitHub · <a href="https://github.com/MarketAthlete">profile</a> · <a href="https://github.com/MarketAthlete/reading-room-public">this site's source</a><br>
@@ -83,6 +92,11 @@
 (function () {
   var box = document.getElementById('shared');
   var SRC = 'https://github.com/MarketAthlete/reading-room-public/blob/main/';
+  /* One line under a title, for the pages that have one. A page without a line here is listed by its title alone. */
+  var about = {
+    '000-start-here/how-this-house-is-built.md': "The idea of Erkan's house on the web: a floor plan in chalk, three fires, two schemes, a heat dial, and a pantry so nobody is lost.",
+    '000-start-here/where-every-word-comes-from.md': 'The rule behind its words: every quotation is one Erkan has published, with its page and the day it was read. And how to suggest a change.'
+  };
   function title(path) {
     var b = path.split('/').pop().replace(/\.(md|pdf)$/, '');
     if (b === 'README') b = path.split('/').slice(-2, -1)[0] || 'index';
@@ -126,12 +140,13 @@
         var t = document.createElement('span'); t.className = 't'; t.textContent = title(k); li.appendChild(t);
         if (p.md) { var a = document.createElement('a'); a.href = SRC + p.md; a.textContent = 'page'; li.appendChild(a); }
         if (p.pdf) { var b = document.createElement('a'); b.href = p.pdf; b.textContent = 'PDF'; li.appendChild(b); }
+        if (about[k]) { var d = document.createElement('span'); d.className = 'd'; d.textContent = about[k]; li.appendChild(d); }
         ul.appendChild(li);
       });
       box.appendChild(ul);
     });
     if (m.generated) { var s = document.createElement('p'); s.className = 'muted'; s.textContent = 'Last copied ' + m.generated + '.'; box.appendChild(s); }
-  }).catch(function () { /* nothing shared yet: keep the message */ });
+  }).catch(function () { /* the first copy has not run yet: keep the two names above */ });
 })();
 </script>
 </body>
